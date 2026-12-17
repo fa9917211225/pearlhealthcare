@@ -1,0 +1,61 @@
+name: Update PP price
+
+# Keeps prices.js (IOCL PP 1350YG, Haridwar) current from Plastemart's price lists.
+on:
+  schedule:
+    - cron: "17 5 * * *"    # 10:47 IST
+    - cron: "47 12 * * *"   # 18:17 IST
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        description: "Also ask GitHub Pages to rebuild the site"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install pdfplumber requests
+
+      - name: Read the price lists and update prices.js
+        run: python scripts/update_prices.py
+
+      - name: Commit prices.js if it changed
+        id: commit
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain prices.js)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add prices.js
+            git commit -m "Update PP 1350YG Haridwar price series"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "prices.js unchanged"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Ask GitHub Pages to rebuild
+        if: always() && (steps.commit.outputs.changed == 'true' || inputs.rebuild == true)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
