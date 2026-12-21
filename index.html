@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Pearl Healthcare | Non-woven masks and bed linen, Kashipur">
 <meta name="twitter:description" content="Non-woven face masks, disposable bed linen, hygiene products and carry bags, made in Kashipur, Uttarakhand. Ask for a sample or a quote.">
 <meta name="twitter:image" content="https://fa9917211225.github.io/pearlhealthcare/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Pearl Healthcare", "url": "https://fa9917211225.github.io/pearlhealthcare/", "logo": "https://fa9917211225.github.io/pearlhealthcare/logo.png", "description": "Non-woven face masks, disposable bed linen, hygiene products and carry bags, made in Kashipur, Uttarakhand. Ask for a sample or a quote.", "email": "pearlnonwovens@gmail.com", "telephone": "+91-72520-20252", "address": {"@type": "PostalAddress", "streetAddress": "Plot 402A, Shree Developer Industrial Area, Mahuakheraganj, Aliganj Road", "addressLocality": "Kashipur", "addressRegion": "Uttarakhand", "postalCode": "244713", "addressCountry": "IN"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Pearl Healthcare", "url": "https://fa9917211225.github.io/pearlhealthcare/", "logo": "https://fa9917211225.github.io/pearlhealthcare/logo.png", "description": "Non-woven face masks, disposable bed linen, hygiene products and carry bags, made in Kashipur, Uttarakhand. Ask for a sample or a quote.", "email": "pearlnonwovens@gmail.com", "foundingDate": "2021", "founder": {"@type": "Person", "name": "Rafat Abrar", "honorificPrefix": "Smt.", "jobTitle": "Founder and Proprietor", "image": "https://fa9917211225.github.io/pearlhealthcare/founder.jpg"}, "telephone": "+91-72520-20252", "address": {"@type": "PostalAddress", "streetAddress": "Plot 402A, Shree Developer Industrial Area, Mahuakheraganj, Aliganj Road", "addressLocality": "Kashipur", "addressRegion": "Uttarakhand", "postalCode": "244713", "addressCountry": "IN"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -156,6 +156,25 @@ a.card:hover{border-color:var(--teal)}
 .steps{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s;list-style:none}
 .steps li{counter-increment:s;border-top:3px solid var(--teal);padding-top:12px}
 .steps li::before{content:counter(s);font-weight:700;color:var(--teal);font-size:22px;display:block}
+.fgrid{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:34px;align-items:start;margin-top:10px}
+.fphoto{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.fphoto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.fphoto figcaption{padding:12px 16px 14px;border-top:3px solid var(--teal);display:flex;flex-direction:column}
+.fphoto figcaption b{color:var(--navy);font-size:16px}
+.fphoto figcaption span{font-size:13px;color:var(--muted)}
+.fmsg .q{font-size:clamp(18px,2.1vw,22px);font-weight:600;line-height:1.4;color:var(--navy);border-left:4px solid var(--teal);padding-left:16px;margin-bottom:16px;max-width:36em;text-wrap:balance}
+.fmsg p{max-width:62ch;margin-bottom:12px}
+.fmsg .sign{font-weight:600;color:var(--navy);margin:4px 0 0}
+.fmsg .sign span{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.fmsg .bio{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.facts{list-style:none;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:28px}
+.facts li{background:var(--mist);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.facts b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.facts span{color:var(--navy);font-weight:600}
+.vals{list-style:none;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));perspective:1100px}
+.vals li{border-top:3px solid var(--teal);padding-top:12px}
+.vals p{color:var(--muted);font-size:14.5px;margin-top:4px}
+@media (max-width:700px){.fgrid{grid-template-columns:1fr;gap:22px}.fphoto{max-width:300px}}
 .band{background:var(--navy);color:#fff;padding:34px 0}
 .band h2{color:#fff}
 .band .row{justify-content:space-between}
@@ -495,6 +514,39 @@ footer .grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
   <section class="sec"><div class="wrap">
     <h1>About Pearl Healthcare</h1>
     <p class="lead">We make non-woven products for healthcare, hygiene, hospitality and packaging at our unit in Mahuakheraganj, Kashipur.</p>
+    <h2>A word from the founder</h2>
+    <div class="fgrid">
+      <figure class="fphoto">
+        <img src="founder.jpg" width="640" height="800" alt="Smt. Rafat Abrar, founder and proprietor of Pearl Healthcare" decoding="async">
+        <figcaption><b>Smt. Rafat Abrar</b><span>Founder and Proprietor</span><span>Ph.D. (Geography)</span></figcaption>
+      </figure>
+      <div class="fmsg">
+        <p class="q">The things people rely on when they need them most should be clean, dependable and fairly priced.</p>
+        <p>Pearl Healthcare began in 2021 with that belief. Whether it is a mask worn through a long shift, bed linen in a hospital ward or a hotel room, or a product used every day at home, there is a real person at the other end of what we make. We make each item as if our own family were going to use it.</p>
+        <p>We are a privately owned proprietorship, and I value that. Decisions are taken here in Kashipur by people you can speak to directly, and we are accountable to our customers.</p>
+        <p>We make only what we can stand behind, claim only what we can support, and are open about price and delivery. If we cannot meet a need, we will say so.</p>
+        <p>As a woman entrepreneur, I hope our unit shows what steady, careful work can build. To everyone who has trusted us with an order, thank you. We will keep earning it.</p>
+        <p class="sign">Smt. Rafat Abrar<span>Founder and Proprietor, Pearl Healthcare</span></p>
+        <p class="bio">Smt. Rafat Abrar is the founder and proprietor of Pearl Healthcare, a woman entrepreneur with a Ph.D. in Geography. The Irshad Ahmed Foundation, which works on some of India's critical development challenges, was founded in 1991 under her leadership.</p>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><b>Founded</b><span>2021</span></li>
+      <li><b>Ownership</b><span>Privately owned proprietorship</span></li>
+      <li><b>Led by</b><span>A woman entrepreneur</span></li>
+      <li><b>Based in</b><span>Kashipur, Uttarakhand</span></li>
+    </ul>
+  </div></section>
+  <section class="sec tint"><div class="wrap">
+    <h2>What we stand for</h2>
+    <ul class="vals">
+      <li><h3>Clean first</h3><p>Products for care and hygiene are made and packed with cleanliness as the first rule.</p></li>
+      <li><h3>Honest claims</h3><p>We describe our products as they are and do not claim what we cannot support.</p></li>
+      <li><h3>Straight dealing</h3><p>Clear quotes, honest delivery timelines and a direct line to the people who run the unit.</p></li>
+      <li><h3>Less waste</h3><p>Clean trimmings go back to be reprocessed into pellets, and we keep looking for ways to waste less.</p></li>
+    </ul>
+  </div></section>
+  <section class="sec"><div class="wrap">
     <h2>Fabric to finished product, with scrap going back</h2>
     <ol class="steps">
       <li><h3>Fabric</h3><p>Pearl International makes the polypropylene non-woven fabric.</p></li>
@@ -883,7 +935,7 @@ draw(); drawStore(); bag(); drawPrices(); show();
   },{threshold:.12,rootMargin:"0px 0px -5% 0px"}) : null;
   function scan(){
     if(!rvIO) return;
-    all(".grid > .card,.steps > li,.who > div,.layers > *").forEach(function(el){
+    all(".grid > .card,.steps > li,.vals > li,.who > div,.layers > *").forEach(function(el){
       if(el.__rv) return; el.__rv=1;
       el.style.setProperty("--i",Math.min(Array.prototype.indexOf.call(el.parentNode.children,el),6));
       el.classList.add("rv"); rvIO.observe(el);
