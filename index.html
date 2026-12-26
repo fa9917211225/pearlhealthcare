@@ -303,7 +303,7 @@ footer .grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
     <nav aria-label="Main">
       <a href="#home">Home</a>
       <a href="#products">Products</a>
-      <a href="#prices">PP price</a>
+      <a href="#prices">Price trend</a>
       <a href="#store">Amazon store</a>
       <a href="#about">About</a>
       <a href="#careers">Careers</a>
@@ -344,7 +344,7 @@ footer .grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
     </div>
   </section>
 
-  <div class="strip"><div class="wrap"><span>PP 1350YG at Haridwar: <b id="stripPrice"></b> per MT, price list of <span id="stripDate"></span></span><a href="#prices">See price history</a></div></div>
+  <div class="strip"><div class="wrap"><span>Spun bonded fabric, Premium Plus Quality: <b id="stripPrice"></b> per MT, as of <span id="stripDate"></span></span><a href="#prices">See price trend</a></div></div>
 
   <section class="sec"><div class="wrap">
     <h2>What we make</h2>
@@ -743,7 +743,7 @@ function drawPrices(){
   if(P.length<2){document.querySelector(".strip").style.display="none";$("ppDate").textContent="The price list could not be loaded. Keep prices.js in the same folder as this page.";return}
   $("stripPrice").textContent=$("ppNow").textContent=rs(last.v);
   $("stripDate").textContent=nice(last.t);
-  $("ppDate").textContent="per MT, list of "+nice(last.t);
+  $("ppDate").textContent="per MT, as of "+nice(last.t);
   $("ppPrev").textContent=move(last.v-P[P.length-2].v);
   var cut=last.t-30*864e5, ref=P[0];
   P.forEach(function(p){if(p.t<=cut) ref=p});
@@ -766,7 +766,7 @@ function drawChart(){
   }
   var d="M"+x(P[0].t)+" "+y(P[0].v);
   for(var i=1;i<P.length;i++) d+="H"+x(P[i].t)+"V"+y(P[i].v);
-  box.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Line chart of the PP 1350YG price at Haridwar. The same figures are in the table below.">'+g+
+  box.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Line chart of the price trend for spun bonded non woven fabric. The same figures are in the table below.">'+g+
     '<path d="'+d+'" fill="none" stroke="#0C7580" stroke-width="2" stroke-linejoin="round"/>'+
     '<circle cx="'+x(last.t)+'" cy="'+y(last.v)+'" r="5" fill="#0C7580" stroke="#fff" stroke-width="2"/>'+
     '<text x="'+(W-r)+'" y="'+(y(last.v)+21)+'" text-anchor="end" style="fill:#0E3A5C;font-weight:600">'+rs(last.v)+'</text>'+
