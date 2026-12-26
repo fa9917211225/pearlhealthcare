@@ -38,7 +38,7 @@ html[data-fx] .hero h1::before{content:attr(data-fx-chip);display:table;font-siz
 html[data-fx=xmas] .fx-bar{background:linear-gradient(90deg,#14573F,#0E3A5C 50%,#14573F)}
 html[data-fx=xmas] .fx-bar svg{color:#F4B740}
 html[data-fx=xmas] .hero{background:linear-gradient(180deg,#B9E0EC 0,#D3ECF3 50%,#EAF6F9 100%)}
-html[data-fx=xmas] .hero .wrap{padding-top:58px;padding-bottom:92px}
+html[data-fx=xmas] .hero .wrap{padding-top:58px;padding-bottom:196px}
 html[data-fx=xmas] .hero h1::before{background:#fff;color:#B3262E;border:1px solid #F0C9CC}
 html[data-fx=xmas] .pearl{background:radial-gradient(circle at 32% 28%,#fff 0,#FFA39C 15%,#D6342D 55%,#8E1A1A 100%);box-shadow:inset -6px -8px 14px rgba(80,0,0,.4)}
 html[data-fx=xmas] .band{border-top:8px solid;border-image:repeating-linear-gradient(135deg,#C8332E 0 10px,#fff 10px 20px) 8}
@@ -47,10 +47,10 @@ html[data-fx=xmas] .band{border-top:8px solid;border-image:repeating-linear-grad
 .fx-lights i{position:absolute;width:9px;height:13px;margin-left:-4.5px;border-radius:50% 50% 55% 55%;background:currentColor;box-shadow:0 0 9px 2px currentColor;animation:fxtw 1.7s ease-in-out infinite}
 @keyframes fxtw{0%,100%{opacity:1}50%{opacity:.3}}
 .fx-drift{position:absolute;left:0;right:0;bottom:-1px;height:46px;z-index:1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='46' viewBox='0 0 600 46' preserveAspectRatio='none'%3E%3Cpath d='M0 24C60 8 120 8 180 22S300 40 360 26 480 6 540 16 590 30 600 24V46H0Z' fill='%23fff'/%3E%3C/svg%3E") repeat-x bottom/600px 46px}
-.fx-snowman{position:absolute;z-index:3;right:max(14px,calc(50% - 548px));bottom:8px;width:98px;pointer-events:none}
+.fx-snowman{position:absolute;z-index:3;left:max(14px,calc(50% - 548px));bottom:8px;width:98px;pointer-events:none}
 .fx-snowman svg{display:block;width:100%;height:auto}
-.fx-bubble{position:absolute;right:-4px;top:-36px;white-space:nowrap;background:#fff;border:1.5px solid #A9CFE0;border-radius:14px;padding:5px 11px;font-size:12.5px;font-weight:600;color:var(--navy)}
-.fx-bubble::after{content:"";position:absolute;right:38px;bottom:-7px;width:11px;height:11px;background:#fff;border-right:1.5px solid #A9CFE0;border-bottom:1.5px solid #A9CFE0;transform:rotate(45deg)}
+.fx-bubble{position:absolute;left:-4px;top:-36px;white-space:nowrap;background:#fff;border:1.5px solid #A9CFE0;border-radius:14px;padding:5px 11px;font-size:12.5px;font-weight:600;color:var(--navy)}
+.fx-bubble::after{content:"";position:absolute;left:38px;bottom:-7px;width:11px;height:11px;background:#fff;border-right:1.5px solid #A9CFE0;border-bottom:1.5px solid #A9CFE0;transform:rotate(45deg)}
 
 /* ---------- New Year ---------- */
 html[data-fx=ny] .fx-bar{background:linear-gradient(90deg,#08263D,#123F63 50%,#08263D);color:#FFE9B8}
